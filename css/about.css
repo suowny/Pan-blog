@@ -1,0 +1,287 @@
+/* ===========================
+   About 页面整体
+=========================== */
+
+.about-main{
+
+    width:90%;
+    max-width:1000px;
+
+    margin:80px auto;
+
+    display:flex;
+    flex-direction:column;
+
+    gap:60px;
+
+    animation:fadeUp 1s ease;
+
+}
+
+
+/* ===========================
+   个人介绍卡片
+=========================== */
+
+.about-card{
+
+    background:var(--card-color);
+
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:var(--shadow);
+
+}
+
+
+/* 文字区域 */
+.info h1{
+
+    font-size:38px;
+
+    margin-bottom:10px;
+
+    color:var(--primary-color);
+
+}
+
+.subtitle{
+
+    color:var(--secondary-color);
+
+    margin-bottom:15px;
+
+    font-size:18px;
+
+}
+
+.desc{
+
+    color:var(--secondary-color);
+
+    line-height:1.8;
+
+    font-size:16px;
+
+}
+
+.contact-list{
+
+    display:flex;
+
+    justify-content:flex-start;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+    margin-top: 30px;
+
+}
+
+
+.contact-list a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:5px;
+
+    padding:10px 10px;
+
+    background:var(--card-color);
+
+    text-decoration:none;
+
+    color:var(--text-color);
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.contact-list a i{
+
+    color:var(--primary-color);
+
+    font-size:18px;
+
+}
+
+.contact-list a p:hover{
+
+    text-decoration: underline;
+
+}
+
+
+/* ===========================
+   留言板
+=========================== */
+
+.message-section{
+
+    margin-top:20px;
+
+}
+
+
+/* 输入区域 */
+.message-form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+    background:var(--card-color);
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:var(--shadow);
+
+    margin-bottom:30px;
+
+}
+
+.message-form input,
+.message-form textarea{
+
+    padding:12px 15px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    font-size:15px;
+
+    outline:none;
+
+    transition:.3s;
+
+}
+
+.message-form input:focus,
+.message-form textarea:focus{
+
+    border-color:var(--primary-color);
+
+    box-shadow:0 0 8px rgba(37,99,235,.2);
+
+}
+
+
+/* 提交按钮 */
+.message-form button{
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:var(--primary-color);
+
+    color:var(--text-color);
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.message-form button:hover{
+
+    background:var(--hover-color);
+
+    transform:translateY(-2px);
+
+}
+
+
+/* 留言列表 */
+.message-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+
+/* 单条留言卡片 */
+.message-card{
+
+    background:var(--card-color);
+
+    padding:20px;
+
+    border-radius:12px;
+
+    box-shadow:var(--shadow );
+
+    transition:.3s;
+
+}
+
+.message-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.message-card h3{
+
+    color:var(--primary-color);
+
+    margin-bottom:8px;
+
+}
+
+.message-card p{
+
+    color:var(--secondary-color);
+
+    margin-bottom:5px;
+
+}
+
+.message-card small{
+
+    color:var(--muted-color);
+
+}
+
+
+/* ===========================
+   动画
+=========================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}

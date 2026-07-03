@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HTML5基础学习 | Pan Blog</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/article.css">
+
+</head>
+
+<body>
+
+    <!-- ================= 导航栏 ================= -->
+
+    <header class="sticky">
+
+        <nav class="navbar">
+
+            <div class="logo">
+                <a href="index.html">Pan Blog</a>
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">首页</a></li>
+                <li><a href="blog.html" class="active">博客</a></li>
+                <li><a href="about.html">关于我</a></li>
+                <li><a href="project.html">项目展示</a></li>
+
+            </ul>
+
+            <div class="nav-tools">
+
+                <button id="themeBtn" title="切换深色模式">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <a href="https://github.com/suowny"
+                    target="_blank"
+                    title="访问我的Github">
+
+                    <i class="fa-brands fa-github"></i>
+
+                </a>
+
+                <button id="topBtn" title="返回顶部">
+                    <i class="fa-solid fa-arrow-up"></i>
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+<!-- ================= 文章主体 ================= -->
+
+<main>
+
+    <section class="article">
+
+        <header class="article-header">
+
+            <h1>
+                OpenCV人脸识别实验
+            </h1>
+
+            <div class="article-meta">
+
+                <span>
+                    <i class="fa-regular fa-calendar"></i>
+                    2026-06-25
+                </span>
+
+                <span class="article-tag">OpenCV</span>
+
+            </div>
+
+            <p class="article-summary">
+
+                基于 FERET 数据集实现 EigenFace 人脸识别，
+                并分析实验结果及系统实现过程。
+
+            </p>
+
+        </header>
+
+        <article class="article-content">
+
+            <h2>一、实验目标</h2>
+
+            <p>
+
+                本实验基于 OpenCV 开发一个简单的人脸识别系统，
+                利用 FERET 数据集训练 EigenFace 模型，实现人脸图像的识别功能，
+                并分析不同情况下识别算法的表现。
+
+            </p>
+
+            <h2>二、实验流程</h2>
+
+            <p>
+
+                首先对 FERET 数据集进行预处理，将图像统一调整为固定尺寸，
+                然后读取训练集建立 EigenFace 模型。
+                完成训练后，对测试图像进行识别，并输出最相似的人脸及对应标签。
+
+            </p>
+
+<pre><code>读取训练集
+      ↓
+图像灰度化
+      ↓
+训练 EigenFace 模型
+      ↓
+读取测试图片
+      ↓
+输出识别结果
+</code></pre>
+
+            <h2>三、实验过程中遇到的问题</h2>
+
+            <ul>
+
+                <li>训练集与测试集路径读取错误。</li>
+
+                <li>图片尺寸不一致导致训练失败。</li>
+
+                <li>非人脸图片也会返回识别结果，需要增加人脸检测模块。</li>
+
+                <li>识别阈值设置不合理会影响准确率。</li>
+
+            </ul>
+
+            <h2>四、实验总结</h2>
+
+            <p>
+
+                通过本次实验，我了解了 EigenFace 算法的基本原理，
+                掌握了 OpenCV 人脸识别模型的训练流程。
+                同时也认识到，仅依赖 EigenFace 无法判断输入是否真正包含人脸，
+                因此实际项目通常会结合 Haar Cascade 或深度学习人脸检测模型，
+                提高系统的识别准确率和鲁棒性。
+
+            </p>
+
+        </article>
+
+        <div class="article-footer">
+
+            <a href="blog.html">
+
+                ← 返回博客列表
+
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+<!-- ================= Footer ================= -->
+
+    <footer>
+
+        <p>
+
+            © 2026 Pan Blog | 基于 HTML5、CSS3、JavaScript 开发
+
+        </p>
+
+    </footer>
+
+    <!-- JavaScript -->
+
+    <script src="js/style.js"></script>
+
+</body>
+
+</html>

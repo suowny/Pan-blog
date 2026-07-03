@@ -1,0 +1,234 @@
+/* ===========================
+   Hero
+=========================== */
+
+.hero {
+    width: 90%;
+    max-width: 1200px;
+    margin: 80px auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.hero-text span {
+    color: var(--primary-color);
+}
+
+.hero-text h2 {
+    color: var(--title-color);
+    margin-bottom: 25px;
+    font-weight: normal;
+}
+
+.hero-text p {
+    color: var(--secondary-color);
+    font-size: 18px;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 8px solid white;
+    box-shadow: var(--shadow);
+    transition: .4s;
+}
+
+.hero-image img:hover {
+    transform: scale(1.05);
+}
+
+
+/* ===========================
+   最新博客
+=========================== */
+
+.latest-blog {
+    width: 90%;
+    max-width: 1200px;
+    margin: 100px auto;
+}
+
+.section-title{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:40px;
+}
+
+.section-title h2{
+    margin:0;
+    font-size:36px;
+    color: var(--title-color);
+}
+
+.more-btn{
+    display:flex;
+    align-items:center;
+    font-size:16px;
+    color: var(--primary-color);
+    font-weight:600;
+    transition:.3s;
+}
+
+.more-btn:hover{
+    transform:translateX(5px);
+}
+
+.blog-container{
+    display:flex;
+    gap:30px;
+}
+
+.blog-card{
+    flex:1;
+    background:var(--card-color);
+    padding:30px;
+    border-radius:15px;
+    box-shadow:var(--shadow);
+    transition:.35s;
+}
+
+.blog-card:hover{
+    transform:translateY(-8px);
+    box-shadow:var(--shadow);
+}
+
+.blog-card h3{
+    color: var(--title-color);
+    margin-bottom:15px;
+}
+
+.blog-card .date{
+    color: var(--secondary-color);
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+.blog-card .summary{
+    color: var(--secondary-color);
+    margin-bottom:25px;
+}
+
+.blog-card a{
+    color: var(--primary-color);
+    font-weight:bold;
+
+    display: inline-block;
+    transition: .3s;
+}
+
+.blog-card a:hover{
+    transform: translateX(5px);
+}
+
+/* ===========================
+   页面动画
+=========================== */
+
+.hero,
+.latest-blog{
+    animation:fadeUp 1s ease;
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+
+/* ===========================
+   首页响应式布局
+=========================== */
+
+@media (max-width:992px){
+
+    .hero{
+        flex-direction:column-reverse;
+        text-align:center;
+    }
+
+    .hero-image img{
+        width:260px;
+        height:260px;
+    }
+
+    .blog-container{
+        flex-direction:column;
+    }
+
+}
+
+@media (max-width:768px){
+
+    .hero-text h1{
+        font-size:38px;
+    }
+
+    .hero-text h2{
+        font-size:24px;
+    }
+
+    .section-title{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .section-title h2{
+        font-size:30px;
+    }
+
+}
+
+@media (max-width:576px){
+
+    .hero{
+        margin:50px auto;
+    }
+
+    .hero-text h1{
+        font-size:30px;
+    }
+
+    .hero-text p{
+        font-size:16px;
+    }
+
+    .hero-image img{
+        width:220px;
+        height:220px;
+    }
+
+    .blog-card{
+        padding:20px;
+    }
+
+}

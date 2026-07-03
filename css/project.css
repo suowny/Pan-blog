@@ -1,0 +1,203 @@
+/* ===========================
+   项目页整体
+=========================== */
+
+.project-main{
+
+    width:90%;
+    max-width:1200px;
+
+    margin:80px auto;
+
+}
+
+
+/* ===========================
+   Grid 布局
+=========================== */
+
+.project-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+
+/* ===========================
+   项目卡片
+=========================== */
+
+.project-card{
+
+    background:var(--card-color);
+
+    border-radius:16px;
+
+    padding:25px;
+
+    box-shadow:var(--shadow);
+
+    transition:.3s;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.project-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:var(--shadow-hover);
+
+}
+
+
+/* ===========================
+   项目封面（占位区）
+=========================== */
+
+.project-cover{
+
+    height:140px;
+
+    border-radius:12px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:40px;
+
+    color:white;
+
+}
+
+
+/* 不同项目颜色 */
+
+.project-cover.html{
+    background:linear-gradient(135deg,#ff7a18,#af002d);
+}
+
+.project-cover.opencv{
+    background:linear-gradient(135deg,#00c6ff,#0072ff);
+}
+
+.project-cover.game{
+    background:linear-gradient(135deg,#f7971e,#ffd200);
+}
+
+.project-cover.opengl{
+    background:linear-gradient(135deg,#7f00ff,#e100ff);
+}
+
+.project-cover.app{
+    background:linear-gradient(135deg,#00b09b,#96c93d);
+}
+
+.project-cover.img{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+}
+
+
+/* ===========================
+   标题与描述
+=========================== */
+
+.project-card h3{
+
+    font-size:18px;
+
+    color:var(--title-color);
+
+}
+
+.project-card p{
+
+    font-size:14px;
+
+    color:var(--secondary-color);
+
+    line-height:1.6;
+
+}
+
+
+/* ===========================
+   技术标签
+=========================== */
+
+.tags{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:8px;
+
+}
+
+.tags span{
+
+    font-size:12px;
+
+    padding:4px 10px;
+
+    background:var(--tag-bg);
+
+    border-radius:999px;
+
+    color:var(--primary-color);
+
+}
+
+/* ===========================
+   页面结束语
+=========================== */
+
+.project-footer{
+
+    text-align:center;
+
+    margin-top:50px;
+
+}
+
+.project-footer p{
+
+    color:var(--secondary-color);
+
+    font-size:16px;
+
+}
+
+
+/* ===========================
+   响应式布局
+=========================== */
+
+@media (max-width:992px){
+
+    .project-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media (max-width:768px){
+
+    .project-grid{
+        grid-template-columns:1fr;
+    }
+
+}

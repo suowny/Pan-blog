@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>关于我 | Pan Blog</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/about.css">
+
+</head>
+
+<body>
+
+    <!-- ================= 导航栏 ================= -->
+
+    <header class="sticky">
+
+        <nav class="navbar">
+
+            <div class="logo">
+                <a href="index.html">Pan Blog</a>
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">首页</a></li>
+                <li><a href="blog.html">博客</a></li>
+                <li><a href="about.html" class="active">关于我</a></li>
+                <li><a href="project.html">项目展示</a></li>
+
+            </ul>
+
+            <div class="nav-tools">
+
+                <button id="themeBtn" title="切换深色模式">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <a href="https://github.com/suowny" target="_blank">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <button id="topBtn" title="返回顶部">
+                    <i class="fa-solid fa-arrow-up"></i>
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================= 主体 ================= -->
+
+    <main class="about-main">
+
+        <!-- ========== 个人介绍 ========== -->
+        <section class="about-section">
+
+            <div class="about-card">
+
+                <div class="info">
+
+                    <h1>Pan</h1>
+
+                    <p class="subtitle">计算机专业本科生</p>
+
+                    <p class="desc">
+
+                        目前主要学习前端开发技术，包括 HTML、CSS、JavaScript。
+                        喜欢记录学习过程并整理技术笔记。
+
+                    </p>
+
+                </div>
+
+                <div class="contact-list">
+
+                    <a href="https://github.com/suowny" target="_blank">
+                        <i class="fa-brands fa-github"></i>
+                        Github: <p>https://github.com/suowny</p>
+                    </a>
+
+                    <a>
+                        <i class="fa-solid fa-envelope"></i>
+                        Email: <p>1902516675@qq.com</p>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ========== 留言板 ========== -->
+        <section class="message-section">
+
+            <h2>留言板</h2>
+
+            <!-- 输入区 -->
+            <div class="message-form">
+
+                <input type="text" id="nameInput" placeholder="请输入你的昵称">
+
+                <textarea id="msgInput" placeholder="写下你的留言..."></textarea>
+
+                <button id="submitBtn">提交留言</button>
+
+            </div>
+
+            <!-- 留言展示区 -->
+            <div class="message-list" id="messageList">
+
+                <!-- JS动态生成 -->
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= Footer ================= -->
+
+    <footer>
+
+        <p>© 2026 Pan Blog | Personal Technical Blog</p>
+
+    </footer>
+
+
+    <!-- JS -->
+    <script src="js/about.js"></script>
+    <script src="js/style.js"></script>
+
+</body>
+
+</html>

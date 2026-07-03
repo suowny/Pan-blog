@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HTML5基础学习 | Pan Blog</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/article.css">
+
+</head>
+
+<body>
+
+    <!-- ================= 导航栏 ================= -->
+
+    <header class="sticky">
+
+        <nav class="navbar">
+
+            <div class="logo">
+                <a href="index.html">Pan Blog</a>
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">首页</a></li>
+                <li><a href="blog.html" class="active">博客</a></li>
+                <li><a href="about.html">关于我</a></li>
+                <li><a href="project.html">项目展示</a></li>
+
+            </ul>
+
+            <div class="nav-tools">
+
+                <button id="themeBtn" title="切换深色模式">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <a href="https://github.com/suowny"
+                    target="_blank"
+                    title="访问我的Github">
+
+                    <i class="fa-brands fa-github"></i>
+
+                </a>
+
+                <button id="topBtn" title="返回顶部">
+                    <i class="fa-solid fa-arrow-up"></i>
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= 文章主体 ================= -->
+
+    <main>
+
+        <section class="article">
+
+            <header class="article-header">
+
+                <h1>
+                    HTML5基础学习
+                </h1>
+
+                <div class="article-meta">
+
+                    <span>
+                        <i class="fa-regular fa-calendar"></i>
+                        2026-06-20
+                    </span>
+
+                    <span class="article-tag">HTML</span>
+
+                </div>
+
+                <p class="article-summary">
+
+                    学习 HTML 页面结构、常用标签及语义化设计，
+                    为网页开发打下基础。
+
+                </p>
+
+            </header>
+
+            <article class="article-content">
+
+                <h2>一、什么是 HTML？</h2>
+
+                <p>
+
+                    HTML（HyperText Markup Language，超文本标记语言）是构建网页最基础的语言，
+                    它通过各种标签描述网页内容的结构。浏览器读取 HTML 文件后，
+                    会根据标签将文本、图片、链接等元素渲染成完整的网页。
+
+                </p>
+
+                <h2>二、HTML5 常用语义化标签</h2>
+
+                <p>
+
+                    与早期大量使用 div 不同，HTML5 提供了许多语义化标签，
+                    能够更加清晰地表达网页各个区域的功能，提高代码可读性。
+
+                </p>
+
+<pre><code>&lt;header&gt;
+    &lt;nav&gt;...&lt;/nav&gt;
+&lt;/header&gt;
+
+&lt;main&gt;
+
+    &lt;section&gt;
+
+    &lt;/section&gt;
+
+&lt;/main&gt;
+
+&lt;footer&gt;
+
+&lt;/footer&gt;
+</code></pre>
+
+                <h2>三、开发过程中需要注意的问题</h2>
+
+                <ul>
+
+                    <li>合理使用 h1~h6 标题层级。</li>
+
+                    <li>图片尽量添加 alt 属性。</li>
+
+                    <li>保持标签嵌套关系正确。</li>
+
+                    <li>尽量使用语义化标签代替大量 div。</li>
+
+                </ul>
+
+                <h2>四、学习总结</h2>
+
+                <p>
+
+                    HTML 是前端开发的基础。通过学习 HTML5，
+                    我不仅掌握了网页结构设计的方法，也了解了语义化标签的重要性。
+                    在后续学习 CSS 和 JavaScript 时，良好的 HTML 结构能够提高开发效率，
+                    也让网页更加规范、易于维护。
+
+                </p>
+
+            </article>
+
+            <div class="article-footer">
+
+                <a href="blog.html">
+
+                    ← 返回博客列表
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ================= Footer ================= -->
+
+    <footer>
+
+        <p>
+
+            © 2026 Pan Blog | 基于 HTML5、CSS3、JavaScript 开发
+
+        </p>
+
+    </footer>
+
+    <!-- JavaScript -->
+
+    <script src="js/style.js"></script>
+
+</body>
+
+</html>

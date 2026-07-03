@@ -1,0 +1,119 @@
+/* ==============================
+   全局基础样式
+   ============================== */
+
+body{
+    background:var(--bg-color);
+    color:var(--text-color);
+    line-height:1.7;
+}
+
+/* ==============================
+   文章整体布局容器
+   ============================== */
+
+.article{
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* ==============================
+   文章头部区域（标签 + 标题 + meta + 简介）
+   ============================== */
+
+.article-header{
+    margin-bottom: 40px;
+}
+
+.article-tag{
+    display: inline-block;
+    padding: 4px 10px;
+    background: var(--tag-bg);
+    color: var(--primary-color);
+    border-radius: 6px;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.article-header h1{
+    font-size: 32px;
+    margin: 10px 0;
+}
+
+.article-meta{
+    display: flex;
+    gap: 20px;
+    font-size: 14px;
+    color: var(--secondary-color);
+}
+
+.article-summary{
+    margin-top: 15px;
+    font-size: 16px;
+    color: var(--secondary-color);
+}
+
+/* ==============================
+   正文内容区域
+   ============================== */
+
+.article-content{
+    margin-top: 40px;
+}
+
+.article-content h2{
+    margin-top: 30px;
+    font-size: 22px;
+    border-left: 4px solid var(--primary-color);
+    padding-left: 10px;
+}
+
+.article-content p{
+    margin: 15px 0;
+    font-size: 16px;
+    color: var(--secondary-color);
+}
+
+.article-content ul{
+    padding-left: 20px;
+}
+
+.article-content li{
+    margin: 8px 0;
+    color: var(--secondary-color);
+}
+
+/* 代码块样式 */
+.article-content pre{
+    background: #1e1e1e;
+    color: #dcdcdc;
+    padding: 15px;
+    border-radius: 8px;
+    overflow-x: auto;
+    margin: 20px 0;
+}
+
+/* ==============================
+   文章底部返回按钮
+   ============================== */
+
+.article-footer{
+    margin-top: 60px;
+    text-align: center;
+}
+
+.article-footer a{
+    display: inline-block;
+    padding: 10px 18px;
+    background: var(--primary-color);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.article-footer a:hover{
+    background: var(--hover-color);
+    transform: translateY(-2px);
+}

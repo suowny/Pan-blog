@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pan | 个人技术博客</title>
+
+    <!--Font Awesome-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/index.css">
+    
+</head>
+
+<body>
+
+    <!-- ================= 导航栏 ================= -->
+    <header class="sticky">
+        <nav class="navbar">
+
+            <div class="logo">
+                <a href="index.html">Pan Blog</a>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">首页</a></li>
+                <li><a href="blog.html">博客</a></li>
+                <li><a href="about.html">关于我</a></li>
+                <li><a href="project.html">项目展示</a></li>
+            </ul>
+
+            <div class="nav-tools">
+                <button id="themeBtn" title="切换深色模式">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <a href="https://github.com/suowny" target="_blank" title="访问我的Github">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <button id="topBtn" title="返回顶部">
+                    <i class="fa-solid fa-arrow-up"></i>
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- ================= Hero ================= -->
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-text">
+
+                <h1>
+                    Hi, I'm <a href="about.html"><span id="typing"></span></a>
+                </h1>
+
+                <h2>计算机专业学生</h2>
+
+                <p>
+                    深圳大学本科在读，
+                    喜欢记录学习过程，分享技术心得，不断探索新的知识。
+                </p>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img src="images/avatar.png" alt="个人头像">
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= 最新博客 ================= -->
+        <section class="latest-blog">
+
+            <div class="section-title">
+
+                <h2>最新博文</h2>
+
+                <a href="blog.html" class="more-btn">了解更多→</a>
+
+            </div>
+
+            <div class="blog-container">
+
+                <!-- 卡片1 -->
+                <article class="blog-card">
+
+                    <h3>HTML5基础学习</h3>
+
+                    <p class="date">
+                        2026-06-20
+                    </p>
+
+                    <p class="summary">
+                        学习HTML页面结构、常用标签及语义化设计，
+                        为网页开发打下基础。
+                    </p>
+
+                    <a href="article1.html">阅读全文 →</a>
+
+                </article>
+
+                <!-- 卡片2 -->
+                <article class="blog-card">
+
+                    <h3>OpenCV人脸识别实验</h3>
+
+                    <p class="date">
+                        2026-06-25
+                    </p>
+
+                    <p class="summary">
+                        基于FERET数据集实现EigenFace人脸识别，
+                        并分析识别效果及实验结果。
+                    </p>
+
+                    <a href="article2.html">阅读全文 →</a>
+
+                </article>
+
+                <!-- 卡片3 -->
+                <article class="blog-card">
+
+                    <h3>JavaScript学习笔记</h3>
+
+                    <p class="date">
+                        2026-06-28
+                    </p>
+
+                    <p class="summary">
+                        学习DOM操作、事件处理及页面交互，
+                        实现更加丰富的网页效果。
+                    </p>
+
+                    <a href="article3.html">阅读全文 →</a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= Footer ================= -->
+    <footer>
+
+        <p>
+            © 2026 Pan Blog | 基于 HTML5、CSS3、JavaScript 开发
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="js/index.js"></script>
+    <script src="js/style.js"></script>
+
+</body>
+
+</html>

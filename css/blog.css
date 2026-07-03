@@ -1,0 +1,231 @@
+/* ===========================
+   博客列表主体
+=========================== */
+
+.blog-list{
+    width:90%;
+    max-width:1000px;
+    margin:80px auto;
+}
+
+
+/* ===========================
+   搜索菜单
+=========================== */
+
+.search-panel{
+
+    max-width:700px;
+
+    margin:30px auto;
+
+    padding:20px;
+
+    background:var(--card-color);
+
+    border-radius:12px;
+
+    box-shadow:var(--shadow);
+
+    display:flex;
+
+    gap:15px;
+
+    align-items: center;
+
+}
+
+.search-panel input{
+
+    flex:1;
+
+    padding:12px 15px;
+
+    border:1px solid #ddd;
+
+    border-radius:8px;
+
+}
+
+.search-panel select{
+
+    width:180px;
+
+    padding:12px;
+
+    border:1px solid #ddd;
+
+    border-radius:8px;
+
+}
+
+
+/* ===========================
+   文章列表
+=========================== */
+
+.article-list{
+
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+
+}
+
+
+/* ===========================
+   单篇文章
+=========================== */
+
+.article-item{
+
+    background:var(--card-color);
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:var(--shadow);
+
+    transition:.35s;
+
+}
+
+.article-item:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:var(--shadow);
+
+}
+
+
+/* ===========================
+   标题
+=========================== */
+
+.article-item h2{
+
+    margin-bottom:15px;
+
+}
+
+.article-item h2 a{
+
+    color:var(--primary-color);
+
+    transition:.3s;
+
+}
+
+.article-item h2 a:hover{
+
+    color:var(--hover-color);
+
+}
+
+
+/* ===========================
+   日期、标签
+=========================== */
+
+.article-info{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:18px;
+
+    color:var(--muted-color);
+
+    font-size:14px;
+
+}
+
+.tag{
+
+    display:inline-block;
+
+    padding:4px 10px;
+
+    background:var(--tag-bg);
+
+    color:var(--primary-color);
+
+    border-radius:6px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+
+/* ===========================
+   摘要
+=========================== */
+
+.article-item p{
+
+    color:var(--secondary-color);
+
+    margin-bottom:20px;
+
+}
+
+
+/* ===========================
+   阅读全文
+=========================== */
+
+.read-more{
+
+    color:var(--primary-color);
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.read-more:hover{
+
+    color:var(--hover-color);
+
+    margin-left:6px;
+
+}
+
+
+/* ===========================
+   页面动画
+=========================== */
+
+.blog-list{
+
+    animation:fadeUp 1s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}

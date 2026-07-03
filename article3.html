@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HTML5基础学习 | Pan Blog</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/article.css">
+
+</head>
+
+<body>
+
+    <!-- ================= 导航栏 ================= -->
+
+    <header class="sticky">
+
+        <nav class="navbar">
+
+            <div class="logo">
+                <a href="index.html">Pan Blog</a>
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">首页</a></li>
+                <li><a href="blog.html" class="active">博客</a></li>
+                <li><a href="about.html">关于我</a></li>
+                <li><a href="project.html">项目展示</a></li>
+
+            </ul>
+
+            <div class="nav-tools">
+
+                <button id="themeBtn" title="切换深色模式">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <a href="https://github.com/suowny"
+                    target="_blank"
+                    title="访问我的Github">
+
+                    <i class="fa-brands fa-github"></i>
+
+                </a>
+
+                <button id="topBtn" title="返回顶部">
+                    <i class="fa-solid fa-arrow-up"></i>
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+<!-- ================= 文章主体 ================= -->
+
+<main>
+
+    <section class="article">
+
+        <header class="article-header">
+
+            <h1>
+                JavaScript学习笔记
+            </h1>
+
+            <div class="article-meta">
+
+                <span>
+                    <i class="fa-regular fa-calendar"></i>
+                    2026-06-28
+                </span>
+
+                <span class="article-tag">JavaScript</span>
+
+            </div>
+
+            <p class="article-summary">
+
+                学习 JavaScript 基础语法、DOM 操作及事件处理，
+                为网页增加动态交互效果。
+
+            </p>
+
+        </header>
+
+        <article class="article-content">
+
+            <h2>一、JavaScript 的作用</h2>
+
+            <p>
+
+                JavaScript 是网页开发中的脚本语言，
+                可以实现页面交互、数据处理以及动态更新内容。
+                配合 HTML 和 CSS，可以开发功能更加丰富的网站。
+
+            </p>
+
+            <h2>二、DOM 操作</h2>
+
+            <p>
+
+                DOM（Document Object Model）提供了操作网页元素的方法，
+                可以通过 JavaScript 获取页面中的标签，
+                修改文本内容、样式或响应用户操作。
+
+            </p>
+
+<pre><code>const title = document.querySelector("h1");
+
+title.textContent = "Hello JavaScript!";
+
+title.style.color = "#2563eb";
+</code></pre>
+
+            <h2>三、事件处理</h2>
+
+            <p>
+
+                JavaScript 可以监听用户行为，
+                如点击、输入、滚动等事件，
+                从而实现更加丰富的交互效果。
+
+            </p>
+
+<pre><code>button.addEventListener("click", function () {
+
+    alert("按钮被点击了！");
+
+});
+</code></pre>
+
+            <h2>四、学习总结</h2>
+
+            <p>
+
+                在学习 JavaScript 的过程中，
+                我掌握了变量、函数、条件语句以及 DOM 操作等基础知识。
+                同时，通过实现深色模式、返回顶部、搜索筛选等功能，
+                对事件监听和页面交互有了更加深入的理解，
+                也为后续学习前端框架打下了基础。
+
+            </p>
+
+        </article>
+
+        <div class="article-footer">
+
+            <a href="blog.html">
+
+                ← 返回博客列表
+
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+<!-- ================= Footer ================= -->
+
+    <footer>
+
+        <p>
+
+            © 2026 Pan Blog | 基于 HTML5、CSS3、JavaScript 开发
+
+        </p>
+
+    </footer>
+
+    <!-- JavaScript -->
+
+    <script src="js/style.js"></script>
+
+</body>
+
+</html>

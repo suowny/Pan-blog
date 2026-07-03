@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>博客 | Pan Blog</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/blog.css">
+
+</head>
+
+<body>
+
+    <!-- ================= 导航栏 ================= -->
+
+    <header class="sticky">
+
+        <nav class="navbar">
+
+            <div class="logo">
+                <a href="index.html">Pan Blog</a>
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">首页</a></li>
+                <li><a href="blog.html" class="active">博客</a></li>
+                <li><a href="about.html">关于我</a></li>
+                <li><a href="project.html">项目展示</a></li>
+
+            </ul>
+
+            <div class="nav-tools">
+
+                <button id="themeBtn" title="切换深色模式">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <a href="https://github.com/suowny"
+                    target="_blank"
+                    title="访问我的Github">
+
+                    <i class="fa-brands fa-github"></i>
+
+                </a>
+
+                <button id="topBtn" title="返回顶部">
+                    <i class="fa-solid fa-arrow-up"></i>
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= 博客列表 ================= -->
+
+    <main>
+
+        <section class="blog-list">
+
+             <!-- 搜索菜单-->
+              <div class="search-panel" id="searchPanel">
+                <input type="text" id="searchInput" placeholder="搜索标题或摘要">
+
+                <select id="categoryFilter">
+                    <option value="all">全部分类</option>
+                    <option value="HTML">HTML</option>
+                    <option value="JavaScript">JavaScript</option>
+                    <option value="OpenCV">OpenCV</option>
+                </select>
+              </div>
+
+            <!-- 文章列表 -->
+
+            <div class="article-list">
+
+                <!-- 第一篇 -->
+
+                <article class="article-item" data-category="HTML">
+
+                    <h2>
+
+                        <a href="article1.html">
+
+                            HTML5基础学习
+
+                        </a>
+
+                    </h2>
+
+                    <div class="article-info">
+
+                        <span>
+
+                            <i class="fa-regular fa-calendar"></i>
+
+                            2026-06-20
+
+                        </span>
+
+                        <span class="tag">HTMl</span>
+
+                    </div>
+
+                    <p>
+
+                        学习HTML页面结构、语义化标签及网页开发基础，
+                        为后续CSS与JavaScript学习打下基础。
+
+                    </p>
+
+                    <a class="read-more" href="article1.html">
+
+                        阅读全文 →
+
+                    </a>
+
+                </article>
+
+                <!-- 第二篇 -->
+
+                <article class="article-item" data-category="OpenCV">
+
+                    <h2>
+
+                        <a href="article2.html">
+
+                            OpenCV人脸识别实验
+
+                        </a>
+
+                    </h2>
+
+                    <div class="article-info">
+
+                        <span>
+
+                            <i class="fa-regular fa-calendar"></i>
+
+                            2026-06-25
+
+                        </span>
+
+                        <span class="tag">OpenCV</span>
+
+                    </div>
+
+                    <p>
+
+                        基于FERET数据集实现EigenFace算法，
+                        对实验结果进行分析与总结。
+
+                    </p>
+
+                    <a class="read-more" href="article2.html">
+
+                        阅读全文 →
+
+                    </a>
+
+                </article>
+
+                <!-- 第三篇 -->
+
+                <article class="article-item" data-category="JavaScript">
+
+                    <h2>
+
+                        <a href="article3.html">
+
+                            JavaScript学习笔记
+
+                        </a>
+
+                    </h2>
+
+                    <div class="article-info">
+
+                        <span>
+
+                            <i class="fa-regular fa-calendar"></i>
+
+                            2026-06-28
+
+                        </span>
+
+                        <span class="tag">JavaScript</span>
+
+                    </div>
+
+                    <p>
+
+                        学习DOM操作、事件监听及页面交互，
+                        提高网页动态效果。
+
+                    </p>
+
+                    <a class="read-more" href="article3.html">
+
+                        阅读全文 →
+
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ================= Footer ================= -->
+
+    <footer>
+
+        <p>
+
+            © 2026 Pan Blog | 基于 HTML5、CSS3、JavaScript 开发
+
+        </p>
+
+    </footer>
+
+    <script src="js/blog.js"></script>
+    <script src="js/style.js"></script>
+
+</body>
+
+</html>
